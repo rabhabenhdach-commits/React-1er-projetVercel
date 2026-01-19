@@ -1,0 +1,9 @@
+.App{
+    border: 1px solid #a02d2d;
+    padding: 10px;
+}
+label span {
+    display: inline-block;
+    width: 150px;
+    margin-top: 10px;
+}

@@ -1,0 +1,91 @@
+.quiz-vocabulaire {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.quiz-vocabulaire h1 {
+  color: #333;
+  margin-bottom: 30px;
+}
+
+.question h2 {
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.option {
+  padding: 15px;
+  font-size: 16px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.option:hover {
+  background-color: #e9e9e9;
+  border-color: #ccc;
+}
+
+.option.vert {
+  background-color: #4CAF50;
+  color: white;
+  border-color: #45a049;
+}
+
+.option.rouge {
+  background-color: #f44336;
+  color: white;
+  border-color: #da190b;
+}
+
+.option:disabled {
+  cursor: not-allowed;
+}
+
+.scores {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 30px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.score-correct {
+  color: #4CAF50;
+}
+
+.score-erreur {
+  color: #f44336;
+}
+
+.bouton-suivant {
+  padding: 12px 30px;
+  font-size: 16px;
+  background-color: #2196F3;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.bouton-suivant:hover:not(:disabled) {
+  background-color: #0b7dda;
+}
+
+.bouton-suivant:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}
