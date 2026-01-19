@@ -1,5 +1,5 @@
 import { applyMiddleware, compose, legacy_createStore } from "redux";
-import rootReducer from "./reducers/rootReducer ";
+import rootReducer from "./reducers/rootReducer";
 import { thunk } from "redux-thunk";
 import { configureStore } from "@reduxjs/toolkit";
 import reducerPosts from "./reducers/reducerPosts";
