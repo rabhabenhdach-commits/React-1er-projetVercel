@@ -75,8 +75,8 @@ import 'bootstrap/dist/css/bootstrap.min.css'
 
 import { Provider } from 'react-redux';
 import { BrowserRouter } from 'react-router-dom';
-import App from './tp thunk avec toolkit/components/App';
-import store from './tp thunk avec toolkit/redux/store';
+import App from './tp-thunk-avec-toolkit/components/App';
+import store from './tp-thunk-avec-toolkit/redux/store';
 // import Button from './Styled Components/Button';
 // import Button2 from './Styled Components/Button2';
 // import { ThemeProvider } from 'styled-components';
